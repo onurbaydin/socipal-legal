@@ -1,58 +1,333 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sociPal – Legal</title>
-  <meta name="description" content="Legal documents for sociPal: Privacy Policy and Terms of Service." />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0F0F1A; color: #E0E0E0; line-height: 1.7; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-    .container { max-width: 720px; margin: 0 auto; padding: 64px 24px; width: 100%; }
-    header { margin-bottom: 56px; }
-    .logo { font-size: 28px; font-weight: 700; color: #fff; letter-spacing: -0.5px; }
-    .logo span { color: #7C5CFC; }
-    h1 { font-size: 40px; font-weight: 800; color: #fff; margin-top: 24px; letter-spacing: -1px; }
-    .subtitle { color: #888; margin-top: 12px; font-size: 15px; max-width: 560px; }
-    .links { margin-top: 48px; display: grid; gap: 16px; }
-    .card { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; background: #17172A; border: 1px solid #22223A; border-radius: 14px; text-decoration: none; color: inherit; transition: border-color .15s ease, transform .15s ease; }
-    .card:hover { border-color: #7C5CFC; transform: translateY(-1px); }
-    .card-title { color: #fff; font-size: 17px; font-weight: 600; }
-    .card-desc { color: #888; font-size: 13px; margin-top: 4px; }
-    .arrow { color: #7C5CFC; font-size: 20px; }
-    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #1E1E2E; color: #555; font-size: 13px; }
-    footer a { color: #7C5CFC; text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#5B3BE0" />
+  <title>Socipal · AI schedules your feed</title>
+  <meta
+    name="description"
+    content="Socipal is an iOS app that uses AI to plan, write, and publish short-form video and image posts to Instagram, Facebook, TikTok, and YouTube on your schedule."
+  />
+  <meta property="og:title" content="Socipal · AI schedules your feed" />
+  <meta property="og:description" content="iOS app for creators and small brands. Soshy writes captions, plans posts, and publishes them across platforms." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://socipal.app" />
+  <link rel="canonical" href="https://socipal.app/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235B3BE0'/%3E%3Ctext x='50' y='66' font-family='-apple-system,system-ui,sans-serif' font-size='52' font-weight='800' text-anchor='middle' fill='white'%3Eip%3C/text%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="logo">soci<span>Pal</span></div>
-      <h1>Legal</h1>
-      <p class="subtitle">Policies and agreements that apply when you use the sociPal mobile application.</p>
-    </header>
-
-    <nav class="links">
-      <a class="card" href="privacy-policy.html">
-        <div>
-          <div class="card-title">Privacy Policy</div>
-          <div class="card-desc">How we collect, use, and protect your information.</div>
-        </div>
-        <span class="arrow">&rarr;</span>
-      </a>
-      <a class="card" href="terms-of-service.html">
-        <div>
-          <div class="card-title">Terms of Service</div>
-          <div class="card-desc">The rules and agreements for using sociPal.</div>
-        </div>
-        <span class="arrow">&rarr;</span>
-      </a>
+  <header class="nav">
+    <a href="#top" class="brand" aria-label="Socipal home">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" rx="22" fill="url(#brandG)" />
+        <text x="50" y="68" font-family="Inter,system-ui" font-size="56" font-weight="800" text-anchor="middle" fill="white" letter-spacing="-2">ip</text>
+        <defs>
+          <linearGradient id="brandG" x1="0" y1="0" x2="100" y2="100">
+            <stop offset="0%" stop-color="#5B3BE0" />
+            <stop offset="100%" stop-color="#B572E6" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <span>socipal</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#platforms">Platforms</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#trust">Privacy</a>
+      <a href="#contact">Support</a>
     </nav>
+    <a class="nav-cta" href="#download">Get the app</a>
+  </header>
 
-    <footer>
-      &copy; 2026 Buyxall LLC. Contact: <a href="mailto:support@socipal.app">support@socipal.app</a>
-    </footer>
-  </div>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">For iPhone · TestFlight</span>
+        <h1>AI schedules your&nbsp;feed.</h1>
+        <p class="lede">
+          Socipal is an iOS app for creators and small brands. Soshy &mdash; our AI assistant &mdash;
+          writes captions, plans posts, and publishes them across Instagram, Facebook, TikTok, and
+          YouTube. You bring the raw video. We do the rest.
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#download">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.49 0-2.534-1.39-3.503-2.71C2.61 18.41 1.5 15.79 1.5 13.32c0-3.92 2.55-6 5.06-6 1.6 0 3.04.96 4 .96.95 0 2.6-.99 4.45-.99.81.03 3.07.32 4.51 2.46-.12.08-2.7 1.57-2.67 4.69.04 3.7 3.24 4.93 3.27 4.95z"/></svg>
+            Download on the App Store
+          </a>
+          <a class="btn ghost" href="#how">See how it works</a>
+        </div>
+        <ul class="hero-points">
+          <li>Connect Instagram, Facebook, TikTok &amp; YouTube</li>
+          <li>AI writes captions in your brand voice</li>
+          <li>Auto-publishes at the time most likely to perform</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-stage">
+              <div class="phone-blob"></div>
+              <div class="soshy">
+                <div class="soshy-dot"></div>
+                <div class="soshy-eye left"></div>
+                <div class="soshy-eye right"></div>
+                <div class="soshy-mouth"></div>
+              </div>
+            </div>
+            <div class="phone-card">
+              <div class="phone-card-row">
+                <div class="phone-pill brand">Instagram · Reel</div>
+                <div class="phone-pill">Tue · 7:42 PM</div>
+              </div>
+              <div class="phone-card-title">Falling leaves, rising moods.</div>
+              <div class="phone-card-tags">
+                <span>#autumnlaunch</span><span>#cozycore</span><span>#newdrop</span>
+              </div>
+              <div class="phone-card-cta">Approve · AI time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IT DOES -->
+    <section class="strip" id="what">
+      <p class="strip-eyebrow">What is Socipal</p>
+      <h2 class="strip-h">
+        A scheduler that <em>actually writes</em>, not just queues.
+      </h2>
+      <p class="strip-body">
+        Most schedulers are calendars. Socipal looks at your media library, groups related shots
+        into campaigns, drafts platform-specific captions, generates branded intro/outro cards from
+        your brand kit, and publishes when your audience is most likely to be online. Everything
+        happens server-side &mdash; you can close the app and the post still goes out.
+      </p>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how">
+      <p class="section-eyebrow">How it works</p>
+      <h2 class="section-h">From raw clip to published post in three taps.</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Bring the raw stuff</h3>
+          <p>Upload a few photos or a short clip. Soshy reads each one, tags the subject, and groups them into campaigns automatically.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Approve the draft</h3>
+          <p>For each campaign, Soshy proposes a hook, caption, hashtags, and the platforms to publish to. Edit anything; ignore anything.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Tap "Schedule"</h3>
+          <p>Pick AI peak time or a specific slot. Socipal publishes for you, fans out the same post to multiple platforms, and tracks how it performed.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section class="platforms" id="platforms">
+      <p class="section-eyebrow">Connected platforms</p>
+      <h2 class="section-h">Why we connect to each platform &mdash; and what we touch.</h2>
+      <p class="section-sub">
+        Socipal only requests the access it needs to publish on your behalf. We never browse other
+        users' content, and we never modify or delete posts you didn't create through Socipal.
+      </p>
+      <div class="grid-platforms">
+        <article class="platform">
+          <div class="platform-icon ig"><span>IG</span></div>
+          <h3>Instagram (Business / Creator)</h3>
+          <p>We use the Instagram Graph API to publish photos, Reels, and Stories from a Page you own. We read insights for the dashboard. We do not access DMs or your personal profile.</p>
+          <code>instagram_basic, instagram_content_publish, pages_show_list, pages_read_engagement</code>
+        </article>
+        <article class="platform">
+          <div class="platform-icon fb"><span>FB</span></div>
+          <h3>Facebook Page</h3>
+          <p>We post photos, videos, and Reels to a Facebook Page you administer. We read aggregate Page insights for analytics. We do not access friends, profile details, or messaging.</p>
+          <code>pages_show_list, pages_manage_posts, pages_read_engagement</code>
+        </article>
+        <article class="platform">
+          <div class="platform-icon tt"><span>TT</span></div>
+          <h3>TikTok</h3>
+          <p>We use TikTok's official Content Posting API (Inbox flow) to send your video to your TikTok account, where you confirm and post. Tokens stay encrypted on our servers.</p>
+          <code>video.publish, user.info.basic</code>
+        </article>
+        <article class="platform">
+          <div class="platform-icon yt"><span>YT</span></div>
+          <h3>YouTube (Shorts &amp; long-form)</h3>
+          <p>We use YouTube Data API v3 to upload videos you composed inside Socipal to your own channel via resumable upload. We read your channel snippet so you can confirm the right account is linked.</p>
+          <code>youtube.upload, youtube, youtube.readonly</code>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <p class="section-eyebrow">What's inside</p>
+      <h2 class="section-h">Built for the parts of social you don't want to do.</h2>
+      <div class="grid-features">
+        <article class="feature">
+          <div class="feature-tag">Brand kit</div>
+          <h3>One brand, every post</h3>
+          <p>Upload a logo. Soshy extracts the palette, picks fonts, and renders a branded intro/outro card you can reuse in every short. No design work.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-tag">AI captions</div>
+          <h3>Captions that don't sound like AI</h3>
+          <p>Voice guide trained on your tone. Soshy writes a hook, body, and hashtags tuned for each platform. Edit, regenerate, or write from scratch.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-tag">Multi-platform</div>
+          <h3>One creative, four feeds</h3>
+          <p>Pick the platforms in one tap; we tailor caption length, hashtags, and aspect ratio per platform automatically. Same intent, native feel.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-tag">AI peak time</div>
+          <h3>Publish when your people are online</h3>
+          <p>We learn from your last 90 days of posts and pick the weekday + hour bucket where your engagement was highest. No manual A/B testing.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-tag">Video pipeline</div>
+          <h3>Reels stitched, not just queued</h3>
+          <p>Cloud-side ffmpeg renders intro + your clip + outro, optionally with ducked music. Saved as a 1080×1920 H.264 file ready to publish.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-tag">Analytics</div>
+          <h3>Why it worked, not just whether</h3>
+          <p>Reach, engagement rate, and best-performing weekday for the last 7/30/90 days. Underperforming posts trigger a Claude rewrite suggestion.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+      <p class="section-eyebrow">Pricing</p>
+      <h2 class="section-h">Subscriptions billed monthly. Cancel anytime.</h2>
+      <p class="section-sub">An active subscription is required to use Socipal. There is no free tier and no free trial.</p>
+      <div class="grid-pricing">
+        <article class="plan">
+          <h3>Starter</h3>
+          <div class="plan-price"><span class="plan-amount">$9</span> / month</div>
+          <ul>
+            <li>60 AI credits / month</li>
+            <li>1 connected account per platform</li>
+            <li>Brand kit (palette + fonts)</li>
+            <li>AI peak time</li>
+          </ul>
+        </article>
+        <article class="plan featured">
+          <div class="plan-badge">Recommended</div>
+          <h3>Pro</h3>
+          <div class="plan-price"><span class="plan-amount">$29</span> / month</div>
+          <ul>
+            <li>300 AI credits / month</li>
+            <li>3 connected accounts per platform</li>
+            <li>Branded intro / outro cards</li>
+            <li>Multi-platform fan-out</li>
+            <li>Cloud video pipeline</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3>Ultra</h3>
+          <div class="plan-price"><span class="plan-amount">$79</span> / month</div>
+          <ul>
+            <li>1,500 AI credits / month</li>
+            <li>Unlimited accounts per platform</li>
+            <li>Premium image-to-video (Veo / Sora)</li>
+            <li>Priority support</li>
+            <li>Agency-ready dashboards</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pricing-foot">Subscriptions are processed by Apple. Manage or cancel in App Store settings. Refunds via Apple per their policy.</p>
+    </section>
+
+    <!-- TRUST -->
+    <section class="trust" id="trust">
+      <p class="section-eyebrow">Privacy &amp; trust</p>
+      <h2 class="section-h">Your tokens stay encrypted. Your content stays yours.</h2>
+      <div class="trust-grid">
+        <div>
+          <h4>What we store</h4>
+          <p>Email, profile details, OAuth refresh tokens, your uploaded media, generated drafts, scheduled and published posts, and aggregated metrics for posts you published through Socipal.</p>
+        </div>
+        <div>
+          <h4>What we never do</h4>
+          <p>We do not sell your data. We do not use your content to train AI models. We do not browse other users' content. We do not modify or delete posts you didn't create through Socipal.</p>
+        </div>
+        <div>
+          <h4>Where it lives</h4>
+          <p>Google Cloud (Firestore, Cloud Storage) in US regions, with Firestore Security Rules that only let you and our server read your data. Tokens travel only over TLS.</p>
+        </div>
+        <div>
+          <h4>Your controls</h4>
+          <p>Disconnect any platform with one tap. Delete your account from Settings. Revoke Socipal in your Facebook account &mdash; we receive the deletion signal and erase your platform connection automatically.</p>
+        </div>
+      </div>
+      <div class="trust-links">
+        <a href="https://socipal.app/privacy-policy.html">Privacy Policy</a>
+        <a href="https://socipal.app/terms-of-service.html">Terms of Service</a>
+        <a href="https://socipal-app.web.app/legal/data-deletion">Data Deletion Request</a>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="download" id="download">
+      <h2>Get Socipal on iPhone.</h2>
+      <p>iOS 16.0 or later. iPhone only.</p>
+      <a class="btn primary big" href="https://apps.apple.com/app/socipal/id0">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.49 0-2.534-1.39-3.503-2.71C2.61 18.41 1.5 15.79 1.5 13.32c0-3.92 2.55-6 5.06-6 1.6 0 3.04.96 4 .96.95 0 2.6-.99 4.45-.99.81.03 3.07.32 4.51 2.46-.12.08-2.7 1.57-2.67 4.69.04 3.7 3.24 4.93 3.27 4.95z"/></svg>
+        Download on the App Store
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-cols">
+      <div>
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <rect width="100" height="100" rx="22" fill="url(#brandG2)" />
+            <text x="50" y="68" font-family="Inter,system-ui" font-size="56" font-weight="800" text-anchor="middle" fill="white" letter-spacing="-2">ip</text>
+            <defs>
+              <linearGradient id="brandG2" x1="0" y1="0" x2="100" y2="100">
+                <stop offset="0%" stop-color="#5B3BE0" />
+                <stop offset="100%" stop-color="#B572E6" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>socipal</span>
+        </a>
+        <p class="footer-by">Built by Onur Baydın · Istanbul.</p>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <a href="#how">How it works</a>
+        <a href="#platforms">Connected platforms</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download">Download</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <a href="https://socipal.app/privacy-policy.html">Privacy Policy</a>
+        <a href="https://socipal.app/terms-of-service.html">Terms of Service</a>
+        <a href="https://socipal-app.web.app/legal/data-deletion">Data Deletion</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a href="mailto:support@socipal.app">support@socipal.app</a>
+        <a href="mailto:privacy@socipal.app">privacy@socipal.app</a>
+      </div>
+    </div>
+    <p class="footer-meta">© 2026 Socipal. All rights reserved. Socipal is an independent third-party service and is not affiliated with Meta, TikTok, or YouTube.</p>
+  </footer>
 </body>
 </html>
